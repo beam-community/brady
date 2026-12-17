@@ -80,8 +80,8 @@ configure this in your config.exs
 See the [CONTRIBUTING] document.
 Thank you, [contributors]!
 
-  [CONTRIBUTING]: CONTRIBUTING.md
-  [contributors]: https://github.com/thoughtbot/brady/graphs/contributors
+  [CONTRIBUTING]: https://github.com/beam-community/.github/blob/main/CONTRIBUTING.md
+  [contributors]: https://github.com/beam-community/brady/graphs/contributors
 
 ## License
 
