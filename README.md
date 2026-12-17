@@ -1,6 +1,9 @@
 # Brady
 
-**Brady is part of the [thoughtbot Elixir family][elixir-phoenix] of projects.**
+> [!WARNING]
+> **Brady is no longer maintained.** The repository is archived and will not receive fixes or new releases.
+> Version 0.0.10 remains available on [Hex](https://hex.pm/packages/brady) and keeps working as published.
+> If you need changes, fork the repository.
 
 Brady provides helper functions for use within Phoenix templates.
 
